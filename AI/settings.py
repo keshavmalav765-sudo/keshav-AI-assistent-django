@@ -32,7 +32,7 @@ ALLOWED_HOSTS = [
     "127.0.0.1",
     "keshav-ai-assistant-django.onrender.com",
     ".onrender.com",
-    "https://keshav-ai-assistent-react-frontend.vercel.app",
+    
 ]
 
 
@@ -136,4 +136,5 @@ CORS_ALLOWED_ORIGINS = [
     "http://127.0.0.1:5173",
     "http://localhost:5174",
     "http://127.0.0.1:5174",
+    "https://keshav-ai-assistent-react-frontend.vercel.app",
 ]
