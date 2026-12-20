@@ -27,7 +27,12 @@ SECRET_KEY = 'django-insecure-rfip80r-%(%gxzls!^&oop4&v21h4h64j-zah1&%%qy3o!x+hi
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "keshav-ai-assistant-django.onrender.com",
+    ".onrender.com",
+]
 
 
 # Application definition
