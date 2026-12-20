@@ -1,0 +1,25 @@
+@"
+# Environment & Secrets (API keys)
+.env
+*.env
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Database & Local Media/Static
+db.sqlite3
+staticfiles/
+media/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+"@ | Set-Content -Path .gitignore
