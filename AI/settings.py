@@ -32,6 +32,7 @@ ALLOWED_HOSTS = [
     "127.0.0.1",
     "keshav-ai-assistant-django.onrender.com",
     ".onrender.com",
+    "https://keshav-ai-assistent-react-frontend.vercel.app",
 ]
 
 
